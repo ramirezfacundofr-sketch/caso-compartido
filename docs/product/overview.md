@@ -36,7 +36,9 @@ Fuente de todo lo que sigue: brief del caso compartido (AFPM).
 Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar.
 
 1. [product] [value] Los Team Leads que conducen reuniones de más de 5 personas se van a herramientas externas para colaborar porque las de Teams no sirven para su trabajo, no porque no las conozcan.
-2. [product] [viability] Si las funciones avanzadas de reunión resolvieran la colaboración en vivo, los Team Leads presionarían a IT para pagar los USD 8 extra de Business Max. Hoy el upgrade no se vende porque el valor no se ve, no por el precio.
-3. [product] [value] El dolor principal de los usuarios es la cantidad y la duración de las reuniones, no lo que pasa dentro de ellas. Mejorar las herramientas de reunión no movería la satisfacción.
-4. [product] [viability] Las cuentas de menos de 100 licencias que bajan de plan solo usan chat y reuniones básicas. Para ellas, el paquete tiene más funciones de las que pueden aprovechar.
-5. [product] [value] En los equipos que tienen Slack o Google Chat activo, el chat de Teams se usa solo porque es obligatorio: si IT lo permitiera, esos equipos lo dejarían.
+2. [opportunity: colaboracion-en-vivo] [value] En las cuentas del segmento (Business Premium, 100+ licencias, sector tecnología, 3+ países, facturación > USD 100M), en al menos el 30% de las sesiones de trabajo de más de 5 personas el contenido se co-edita en una herramienta externa (no solo se muestra), y quien conduce declara perder 15 minutos o más por sesión coordinando quién comparte y quién toca el contenido.
+3. [product] [viability] Si las funciones avanzadas de reunión resolvieran la colaboración en vivo, los Team Leads presionarían a IT para pagar los USD 8 extra de Business Max. Hoy el upgrade no se vende porque el valor no se ve, no por el precio.
+4. [opportunity: colaboracion-en-vivo] [viability] En al menos el 25% de las cuentas del segmento hay gasto activo en Miro, Mural, FigJam o Lucid fuera de Microsoft 365, equivalente a USD 8 o más por usuario cubierto, de modo que IT podría financiar Max consolidando, sin presupuesto nuevo.
+5. [product] [value] El dolor principal de los usuarios es la cantidad y la duración de las reuniones, no lo que pasa dentro de ellas. Mejorar las herramientas de reunión no movería la satisfacción.
+6. [product] [viability] Las cuentas de menos de 100 licencias que bajan de plan solo usan chat y reuniones básicas. Para ellas, el paquete tiene más funciones de las que pueden aprovechar.
+7. [product] [value] En los equipos que tienen Slack o Google Chat activo, el chat de Teams se usa solo porque es obligatorio: si IT lo permitiera, esos equipos lo dejarían.
